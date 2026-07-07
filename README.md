@@ -17,8 +17,7 @@ Compared six strategies (buy-and-hold to LSTM) on NIFTY 50
 over 5 years. Introduced the **Complexity Penalty** metric 
 to quantify how transaction costs erode model sophistication.
 
-Key finding: SMA break-even cost is **43x higher** than LSTM's.
-At Indian market costs, LSTM is already unprofitable.
+Key finding: SMA Crossover remains profitable at costs up to 5.977% per trade. XGBoost fails at 0.490%. LSTM is already losing money at current Indian market cost levels (0.14%).
 
 ---
 
