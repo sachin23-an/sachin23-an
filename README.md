@@ -27,6 +27,7 @@ Key finding: SMA Crossover remains profitable at costs up to 5.977% per trade. X
 | nifty-timeseries | ARIMA + GARCH on NIFTY 50, stationarity tests, forecasting | 🔄 Building |
 | options-pricer | Black-Scholes, Greeks, Newton-Raphson IV solver from scratch | 🔜 Coming |
 | pairs-trading | Engle-Granger cointegration, z-score signals, backtest | 🔜 Coming |
+| live-data-pipeline | yfinance → cleaning → sqlite3 → cron-scheduled ETL pipeline | 🔜 Coming |
 
 ---
 
