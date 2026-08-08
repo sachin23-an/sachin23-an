@@ -1,5 +1,6 @@
 # Sachin Kumar
 **IIT Madras · Data Science · Quantitative Finance**
+
 Building systematic trading and risk analytics projects 
 from scratch. Interested in quant research, algorithmic 
 trading, and market risk.
