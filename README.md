@@ -1,6 +1,5 @@
 # Sachin Kumar
 **IIT Madras · Data Science · Quantitative Finance**
-
 Building systematic trading and risk analytics projects 
 from scratch. Interested in quant research, algorithmic 
 trading, and market risk.
@@ -24,8 +23,8 @@ Key finding: SMA Crossover remains profitable at costs up to 5.977% per trade. X
 | [backtesting-engine](https://github.com/sachin23-an/backtesting-engine) | SMA + Bollinger, Sharpe/CAGR/MaxDD from scratch, Monte Carlo | ✅ Complete |
 | [adaptive-option-regime-ml](https://github.com/sachin23-an/adaptive-option-regime-ml) | ML regime filter for 4 weekly option strategies, walk-forward validated | ✅ Complete |
 | [multi-method-var-stress-testing](https://github.com/sachin23-an/multi-method-var-stress-testing) | 4-method VaR/CVaR, Kupiec backtest, real historical stress tests | ✅ Complete |
-| nifty-timeseries | ARIMA + GARCH on NIFTY 50, stationarity tests, forecasting | 🔄 Building |
-| options-pricer | Black-Scholes, Greeks, Newton-Raphson IV solver from scratch | 🔜 Coming |
+| [nifty50-time-series-arima-garch](https://github.com/sachin23-an/nifty50-time-series-arima-garch) | ARIMA + GARCH on NIFTY 50, stationarity tests, forecasting | ✅ Complete |
+| [options-pricer-greeks-iv-solver](https://github.com/sachin23-an/options-pricer-greeks-iv-solver) | Black-Scholes, Greeks, Newton-Raphson IV solver from scratch | ✅ Complete |
 | pairs-trading | Engle-Granger cointegration, z-score signals, backtest | 🔜 Coming |
 | live-data-pipeline | yfinance → cleaning → sqlite3 → cron-scheduled ETL pipeline | 🔜 Coming |
 
