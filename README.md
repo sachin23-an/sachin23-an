@@ -26,8 +26,8 @@ Key finding: SMA Crossover remains profitable at costs up to 5.977% per trade. X
 | [multi-method-var-stress-testing](https://github.com/sachin23-an/multi-method-var-stress-testing) | 4-method VaR/CVaR, Kupiec backtest, real historical stress tests | ✅ Complete |
 | [nifty50-time-series-arima-garch](https://github.com/sachin23-an/nifty50-time-series-arima-garch) | ARIMA + GARCH on NIFTY 50, stationarity tests, forecasting | ✅ Complete |
 | [options-pricer-greeks-iv-solver](https://github.com/sachin23-an/options-pricer-greeks-iv-solver) | Black-Scholes, Greeks, Newton-Raphson IV solver from scratch | ✅ Complete |
-| pairs-trading | Engle-Granger cointegration, z-score signals, backtest | 🔜 Coming |
-| live-data-pipeline | yfinance → cleaning → sqlite3 → cron-scheduled ETL pipeline | 🔜 Coming |
+| [pairs-trading-cointegration](https://github.com/sachin23-an/pairs-trading-cointegration) | Engle-Granger cointegration, z-score signals, walk-forward backtest | ✅ Complete |
+| [live-market-data-pipeline](https://github.com/sachin23-an/live-market-data-pipeline) | yfinance → validate → transform → sqlite3 upsert → cron-scheduled ETL | ✅ Complete |
 
 ---
 
