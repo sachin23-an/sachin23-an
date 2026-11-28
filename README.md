@@ -1,7 +1,7 @@
 # Sachin Kumar
 
 **Quantitative Research | Systematic Trading | Market Microstructure & Risk**    
-*B.S. in Data Science and Applications, Indian Institute of Technology Madras ('27)*  
+  
 
 [LinkedIn](https://www.linkedin.com/in/sachin-kumar-6b5609257/) • [Email](mailto:sachinkumar2310235@gmail.com) • [Institutional Email](mailto:23f1000345@ds.study.iitm.ac.in)
 
