@@ -7,7 +7,7 @@
 
 ---
 
-## 🔬 Research & Working Papers
+##  Research & Working Papers
 **[The Complexity Trap](https://github.com/sachin23-an/the-complexity-trap)**  
 *Independent Working Paper · July 2026*  
 Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net Sharpe}$) to quantify transaction-cost erosion across six systematic strategies on NIFTY 50 over 5 years.  
@@ -15,7 +15,7 @@ Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net S
 
 ---
 
-## 🚀 Flagship Quantitative Projects
+##  Flagship Quantitative Projects
 
 | Project | Core Domain & Stack | Hard Out-of-Sample Results / Methodology |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net S
 
 ---
 
-## 🛠️ Additional Quantitative Toolkits
+##  Additional Quantitative Toolkits
 
 * **[adaptive-option-regime-ml](https://github.com/sachin23-an/adaptive-option-regime-ml)**: Machine learning regime filter for weekly options strategies with walk-forward validation.
 * **[options-pricer-greeks-iv-solver](https://github.com/sachin23-an/options-pricer-greeks-iv-solver)**: Vectorized Black-Scholes pricing engine, analytic Greeks, and Newton-Raphson implied volatility solver from scratch.
@@ -36,14 +36,14 @@ Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net S
 
 ---
 
-## 💻 Technical Stack
+##  Technical Stack
 * **Languages:** Python (NumPy, Numba, SciPy, Pandas, Polars), C++, SQL, Bash
 * **Quant & ML:** Statsmodels, Scikit-learn, LightGBM, XGBoost
 * **Microstructure & Risk:** L2/L3 Order Book Replay, Order Flow Imbalance (OFI), Micro-price, Queue Position Modeling, VaR/CVaR, Kupiec LR Test, Purged Group Walk-Forward Splits
 
 ---
 
-## 🏆 Experience & Achievements
+##  Experience & Achievements
 * **Quant Researcher Intern**, TLK Industries Private Limited (*Aug 2026 – Nov 2026*)
   * Developed walk-forward systematic trading strategies and alpha signals in Python/C++ with transaction-cost modeling.
 * **First Place in Mathematics**, IIT Madras Paradox 2023
