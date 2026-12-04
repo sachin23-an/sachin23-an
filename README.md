@@ -37,7 +37,7 @@ Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net S
 ---
 
 ##  Technical Stack
-* **Languages:** Python (NumPy, Numba, SciPy, Pandas, Polars), C++, SQL, Bash
+* **Languages:** Python (NumPy, Numba, SciPy, Pandas, Polars), C++, SQL, Bash, linux
 * **Quant & ML:** Statsmodels, Scikit-learn, LightGBM, XGBoost
 * **Microstructure & Risk:** L2/L3 Order Book Replay, Order Flow Imbalance (OFI), Micro-price, Queue Position Modeling, VaR/CVaR, Kupiec LR Test, Purged Group Walk-Forward Splits
 
