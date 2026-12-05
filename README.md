@@ -48,7 +48,7 @@ Introduced the **Complexity Penalty** metric ($\text{Gross Sharpe} - \text{Net S
   * Developed walk-forward systematic trading strategies and alpha signals in Python/C++ with transaction-cost modeling.
 * **First Place in Mathematics**, IIT Madras Paradox 2023
 * **B.S. in Data Science and Applications**, Indian Institute of Technology Madras (*2023 – 2027*)
-* **Founder & Secretary**, Boundless Travel Society (*Scaled community to 4,000+ members*)
+* **Founder & Secretary**, Boundless Travel Society (*Scaled community to 5,000+ members*)
 
 ---
 
